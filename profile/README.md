@@ -117,65 +117,33 @@ Full measurement methodology lives in [halcyonhub.github.io/PERFORMANCE.md](http
 
 ## Credits & thanks
 
-<p align="center">
-  <a href="https://github.com/CollapseLauncher/Collapse">
-    <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/thanks-collapse.svg" alt="Thank you to Collapse Launcher (@neon-nyan and contributors)" width="840" />
-  </a>
-</p>
+Halcyon would not be possible without these community projects. Please check them out and support their maintainers too.
 
-### Community services
+### Inspiration & community services
+- **[Collapse Launcher](https://github.com/CollapseLauncher/Collapse)** ([@neon-nyan](https://github.com/neon-nyan) & contributors): daily launcher I used for years before starting Halcyon, and a direct inspiration for how a community gacha hub should feel.
+- **[Enka.Network](https://enka.network)** ([EnkaNetwork/API-docs](https://github.com/EnkaNetwork/API-docs)): powers HoYo showcase enrichment, namecards, and build data across Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero.
+- **[Eremora](https://eremora.com)**: powers Morimens UID profiles, Awakener showcases, and D-Zone / Phantasmal Dive challenge history.
+- **[hoyo-codes.seria.moe](https://hoyo-codes.seria.moe)** ([@seriaati](https://github.com/seriaati)): keeps active Genshin, Star Rail, and ZZZ redeem codes up to date for 1-click claiming.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://enka.network">
-        <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/icon-enka.png" width="34" height="34" alt="Enka.Network" />
-      </a><br /><br />
-      <strong><a href="https://enka.network">Enka.Network</a></strong><br />
-      <sub>Powers HoYo showcase enrichment, namecards, and build data across Genshin, HSR, and ZZZ via <a href="https://github.com/EnkaNetwork/API-docs">EnkaNetwork/API-docs</a>.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://eremora.com">
-        <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/icon-eremora.svg" width="34" height="34" alt="Eremora" />
-      </a><br /><br />
-      <strong><a href="https://eremora.com">Eremora</a></strong><br />
-      <sub>Makes Morimens UID dossiers, Awakener showcases, and D-Zone / Phantasmal Dive challenge tracking possible.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://hoyo-codes.seria.moe">
-        <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/icon-seria.png" width="34" height="34" alt="hoyo-codes" />
-      </a><br /><br />
-      <strong><a href="https://hoyo-codes.seria.moe">hoyo-codes</a></strong><br />
-      <sub>Maintained by <a href="https://github.com/seriaati">@seriaati</a>. Keeps live Genshin, Star Rail, and ZZZ redeem codes up to date for 1-click claiming.</sub>
-    </td>
-  </tr>
-</table>
-
-### Community automation engines
-
-Halcyon does not bundle or redistribute bot source code. Installing or updating a bot downloads official releases directly from each upstream repository:
-
-| Engine | Game | License | Repository |
-| :--- | :--- | :--- | :--- |
-| <img src="https://halcyonhub.github.io/assets/icon-genshin.jpg" width="20" height="20" alt="" align="absmiddle" /> **BetterGI** | Genshin Impact | <code>GPL&#8209;3.0</code> | [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) |
-| <img src="https://halcyonhub.github.io/assets/icon-hsr.jpg" width="20" height="20" alt="" align="absmiddle" /> **March7thAssistant** | Honkai: Star Rail | <code>GPL&#8209;3.0</code> | [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) |
-| <img src="https://halcyonhub.github.io/assets/icon-zzz.jpg" width="20" height="20" alt="" align="absmiddle" /> **OneDragon** | Zenless Zone Zero | <code>GPL&#8209;3.0</code> | [OneDragon-Anything/ZenlessZoneZero-OneDragon](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon) |
-| <img src="https://halcyonhub.github.io/assets/icon-endfield.jpg" width="20" height="20" alt="" align="absmiddle" /> **MaaEnd** | Arknights: Endfield | <code>AGPL&#8209;3.0</code> | [MaaEnd/MaaEnd](https://github.com/MaaEnd/MaaEnd) |
-| <img src="https://halcyonhub.github.io/assets/icon-arknights.jpg" width="20" height="20" alt="" align="absmiddle" /> **MAA** | Arknights | <code>AGPL&#8209;3.0</code> | [MaaAssistantArknights/MaaAssistantArknights](https://github.com/MaaAssistantArknights/MaaAssistantArknights) |
-| <img src="https://halcyonhub.github.io/assets/icon-nikke.jpg" width="20" height="20" alt="" align="absmiddle" /> **NIKKEAutoScript** | NIKKE | <code>GPL&#8209;3.0</code> | [megumiss/NIKKEAutoScript](https://github.com/megumiss/NIKKEAutoScript) |
-| <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/icon-maaxyz.png" width="20" height="20" alt="" align="absmiddle" /> **MaaFramework** | MAA core framework | <code>LGPL&#8209;3.0</code> | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) |
-| <img src="https://halcyonhub.github.io/assets/icon-wuwa.jpg" width="20" height="20" alt="" align="absmiddle" /> **ok-wuthering-waves** | Wuthering Waves *(soon)* | <code>GPL&#8209;3.0</code> | [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) |
+### Automation engines
+Halcyon does not bundle or redistribute bot source code; installing or updating a bot downloads official releases directly from each upstream repository:
+- **[BetterGI](https://github.com/babalae/better-genshin-impact)**: Genshin Impact automation (`GPL-3.0`)
+- **[March7thAssistant](https://github.com/moesnow/March7thAssistant)**: Honkai: Star Rail automation (`GPL-3.0`)
+- **[OneDragon](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon)**: Zenless Zone Zero automation (`GPL-3.0`)
+- **[MaaEnd](https://github.com/MaaEnd/MaaEnd)**: Arknights: Endfield automation (`AGPL-3.0`)
+- **[MAA](https://github.com/MaaAssistantArknights/MaaAssistantArknights)**: Arknights automation (`AGPL-3.0`)
+- **[NIKKEAutoScript](https://github.com/megumiss/NIKKEAutoScript)**: Goddess of Victory: NIKKE automation (`GPL-3.0`)
+- **[MaaFramework](https://github.com/MaaXYZ/MaaFramework)**: core computer-vision framework powering the MAA ecosystem (`LGPL-3.0`)
+- **[ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)**: Wuthering Waves automation, planned for an upcoming release (`GPL-3.0`)
 
 ### Data catalogs & stack
+- **Arknights data & art:** [Kengxxiao/ArknightsGameData_YoStar](https://github.com/Kengxxiao/ArknightsGameData_YoStar), [yuanyan3060/ArknightsGameResource](https://github.com/yuanyan3060/ArknightsGameResource), and [fexli/ArknightsResource](https://github.com/fexli/ArknightsResource)
+- **NIKKE data & sprites:** [NKAS BlaBlaLink Data](https://nkas.pages.dev), [nikke-db-legacy](https://nikke-db-legacy.pages.dev), and [DotGG NIKKE](https://dotgg.gg/nikke/)
+- **Core stack:** [Tauri](https://github.com/tauri-apps/tauri), [React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [React Flow](https://github.com/xyflow/xyflow), [Lucide](https://github.com/lucide-icons/lucide), [Tabler Icons](https://github.com/tabler/tabler-icons), [Sonner](https://github.com/emilkowal/sonner), [cmdk](https://github.com/pacocoursey/cmdk), and [Tailscale](https://tailscale.com)
 
-- **Arknights data &amp; art:** [Kengxxiao/ArknightsGameData_YoStar](https://github.com/Kengxxiao/ArknightsGameData_YoStar), [yuanyan3060/ArknightsGameResource](https://github.com/yuanyan3060/ArknightsGameResource), and [fexli/ArknightsResource](https://github.com/fexli/ArknightsResource).
-- **NIKKE data &amp; sprites:** [NKAS BlaBlaLink Data](https://nkas.pages.dev), [nikke-db-legacy](https://nikke-db-legacy.pages.dev), and [DotGG NIKKE](https://dotgg.gg/nikke/).
-- **Core stack:** [Tauri](https://github.com/tauri-apps/tauri), [React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [React Flow](https://github.com/xyflow/xyflow), [Lucide](https://github.com/lucide-icons/lucide), [Tabler Icons](https://github.com/tabler/tabler-icons), [Sonner](https://github.com/emilkowal/sonner), [cmdk](https://github.com/pacocoursey/cmdk), and [Tailscale](https://tailscale.com).
-
-Full crate licenses and attributions live in [THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md).
+Full library licenses and attributions live in [THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md).
 
 ---
-
 ## Privacy, security & disclaimer
 
 - **Local storage only:** Cookies, tokens, Discord webhooks, routines, playtime logs, and caches stay under `%APPDATA%\Halcyon\`. No cloud backend or telemetry.

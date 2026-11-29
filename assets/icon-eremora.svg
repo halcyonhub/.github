@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Eremora">
-  <rect width="64" height="64" rx="14" fill="#17151a"/>
-  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#fff8eb" stroke-opacity="0.12" stroke-width="1.5"/>
-  <path d="M17 12h34v9H28v7h20v8H28v7h23v9H17z" fill="#ece7df"/>
-</svg>
