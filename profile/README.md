@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://halcyonhub.github.io/">
-    <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/hero-showcase.png" alt="Halcyon: Native Windows hub for gacha dailies, visual routines, unified profiles, and live telemetry" width="900" />
+    <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/hero-showcase.png" alt="Halcyon: native Windows hub for gacha dailies, visual routines, unified profiles, and live telemetry" width="900" />
   </a>
 
   <p>
@@ -13,13 +13,13 @@
 
   <p>
     <strong>Wake up to finished gacha dailies.</strong><br />
-    A native Windows desktop hub for scheduled bots, visual routines, unified 7-game profiles, pre-launch graphics controls, and playtime tracking.<br />
+    A native Windows hub built with Tauri v2, Rust, and React 19 for scheduled bots, visual routines, unified 7-game profiles, pre-launch graphics controls, and playtime tracking.<br />
     <sub>Built by <a href="https://github.com/zequen">@zequen</a>.</sub>
   </p>
 
   <p>
     <a href="https://halcyonhub.github.io/">
-      <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/btn-website.svg" alt="Live Preview: halcyonhub.github.io" />
+      <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/btn-website.svg" alt="Live Preview at halcyonhub.github.io" />
     </a>
   </p>
 </div>
@@ -41,7 +41,7 @@ Six games are wired for scheduled daily automation; all seven include unified pr
 | <img src="https://halcyonhub.github.io/assets/icon-morimens.jpg" width="20" height="20" alt="" align="absmiddle" /> **Morimens** | *Launcher &amp; profile* | Eremora (UID) | D-Zone, Phantasmal Dive | - | - |
 
 > [!NOTE]
-> **In progress:** <img src="https://halcyonhub.github.io/assets/icon-wuwa.jpg" width="16" height="16" alt="" align="absmiddle" /> **Wuthering Waves** (`ok-wuthering-waves`) and <img src="https://halcyonhub.github.io/assets/icon-fgo.jpg" width="16" height="16" alt="" align="absmiddle" /> **Fate/Grand Order** (`MaaFgo`) are scaffolded for upcoming releases.
+> **Coming soon:** <img src="https://halcyonhub.github.io/assets/icon-wuwa.jpg" width="16" height="16" alt="" align="absmiddle" /> **Wuthering Waves** (`ok-wuthering-waves`) and <img src="https://halcyonhub.github.io/assets/icon-fgo.jpg" width="16" height="16" alt="" align="absmiddle" /> **Fate/Grand Order** (`MaaFgo`) are scaffolded for upcoming releases.
 
 ---
 
@@ -58,24 +58,24 @@ Wire **Trigger**, **Condition** (weekday, bot status, live Stamina/Sanity thresh
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/feature-overview.png" alt="Halcyon 6-column Overview dashboard" />
       <br />
-      <sub><strong>Overview grid</strong>: 19 drag-and-resize widgets, live stamina watches, check-ins, and server reset timers.</sub>
+      <sub><strong>Overview grid:</strong> 19 drag-and-resize widgets, live stamina watches, check-ins, and server reset timers.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/feature-profiles.png" alt="Halcyon Unified Game Profile Dossier" />
       <br />
-      <sub><strong>Unified game dossiers</strong>: Crit Value (CV) gear scoring, monthly pull ledgers, and Arknights RIIC / Recruitment timers.</sub>
+      <sub><strong>Unified game dossiers:</strong> Crit Value (CV) gear scoring, monthly pull ledgers, and Arknights RIIC / Recruitment timers.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/feature-settings.png" alt="Halcyon Pre-Launch Game Settings" />
       <br />
-      <sub><strong>Pre-launch settings &amp; playtime</strong>: FPS caps, HDR, DLSS, and Frame Gen via native Windows Registry FFI.</sub>
+      <sub><strong>Pre-launch settings &amp; playtime:</strong> FPS caps, HDR, DLSS, and Frame Gen via native Windows Registry FFI.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/feature-discord.png" alt="Halcyon Discord Webhook Settings and Live Preview" />
       <br />
-      <sub><strong>Discord alerts &amp; Tailscale remote</strong>: 5 structured embeds, quiet hours, completion captures, and private mobile PWA control.</sub>
+      <sub><strong>Discord alerts &amp; Tailscale remote:</strong> 5 structured embeds, quiet hours, completion captures, and private mobile PWA control.</sub>
     </td>
   </tr>
 </table>
@@ -84,7 +84,7 @@ Wire **Trigger**, **Condition** (weekday, bot status, live Stamina/Sanity thresh
 <summary><strong>Remote access, setup, and update checks</strong></summary>
 
 - **Tailscale remote control:** Embedded loopback-only HTTP + SSE bridge (`127.0.0.1:1422`) for private phone/tablet PWA access and on-demand screen snapshots, plus a `--headless-bridge` CLI mode.
-- **Guided first-run setup:** Scans local drives (`C:`–`F:`) for existing games and bots, installs prerequisites and upstream community bots in 1 click, and registers elevated Windows Task Scheduler jobs (`HalcyonGachaDailies`).
+- **Guided first-run setup:** Scans local drives (`C:`–`F:`) for existing games and bots, installs prerequisites and upstream community bots in one click, and registers elevated Windows Task Scheduler jobs (`HalcyonGachaDailies`).
 - **Release tracking:** Checks upstream GitHub Releases for Halcyon and all 6 integrated bots with English patch-note translation.
 
 </details>
@@ -93,7 +93,7 @@ Wire **Trigger**, **Condition** (weekday, bot status, live Stamina/Sanity thresh
 
 ## Native footprint
 
-Compiled with **Tauri v2 + Rust** (`lto = true`, `strip = true`, `opt-level = 3`) using Windows' built-in Edge WebView2 instead of bundling Chromium.
+Compiled natively with **Tauri v2 + Rust** (`lto = true`, `strip = true`, `opt-level = 3`) using Windows' built-in Edge WebView2 instead of bundling Chromium.
 
 | Metric | Halcyon (`v0.2.1`) | Typical Electron hubs |
 | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ Compiled with **Tauri v2 + Rust** (`lto = true`, `strip = true`, `opt-level = 3`
 | **Tray memory** | **~33 MB** working set (~4.3 MB private), **0 MB** when closed | 150–350+ MB in tray |
 | **Background load** | **~0%** idle CPU, **0** background services, **1** bot at a time | Persistent Chromium/Node tray |
 
-Full measurement methodology lives in [halcyonhub.github.io/PERFORMANCE.md](https://halcyonhub.github.io/PERFORMANCE.md).
+Full measurement methodology lives in **[halcyonhub.github.io/PERFORMANCE.md](https://halcyonhub.github.io/PERFORMANCE.md)**.
 
 ---
 
@@ -141,9 +141,10 @@ Halcyon does not bundle or redistribute bot source code; installing or updating 
 - **NIKKE data & sprites:** [NKAS BlaBlaLink Data](https://nkas.pages.dev), [nikke-db-legacy](https://nikke-db-legacy.pages.dev), and [DotGG NIKKE](https://dotgg.gg/nikke/)
 - **Core stack:** [Tauri](https://github.com/tauri-apps/tauri), [React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [React Flow](https://github.com/xyflow/xyflow), [Lucide](https://github.com/lucide-icons/lucide), [Tabler Icons](https://github.com/tabler/tabler-icons), [Sonner](https://github.com/emilkowal/sonner), [cmdk](https://github.com/pacocoursey/cmdk), and [Tailscale](https://tailscale.com)
 
-Full library licenses and attributions live in [THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md).
+Full library licenses and attributions live in **[THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md)**.
 
 ---
+
 ## Privacy, security & disclaimer
 
 - **Local storage only:** Cookies, tokens, Discord webhooks, routines, playtime logs, and caches stay under `%APPDATA%\Halcyon\`. No cloud backend or telemetry.
