@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://halcyonhub.github.io/">
-    <img src="./assets/hero-showcase.png" alt="Halcyon: Native Windows hub for gacha dailies, visual routines, and unified game profiles" width="880" />
+    <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/hero-showcase.png" alt="Halcyon: Native Windows hub for gacha dailies, visual routines, and unified game profiles" width="880" />
   </a>
 
   <p>
@@ -21,7 +21,7 @@
 
   <p>
     <a href="https://halcyonhub.github.io/">
-      <img src="./assets/btn-website.svg" alt="Live Preview: halcyonhub.github.io" />
+      <img src="https://raw.githubusercontent.com/halcyonhub/.github/main/assets/btn-website.svg" alt="Live Preview: halcyonhub.github.io" />
     </a>
   </p>
 </div>
