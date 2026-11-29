@@ -134,9 +134,14 @@ Built natively with **Tauri v2 + Rust** (`lto = true`, `strip = true`, `opt-leve
 
 ## Ecosystem & Special Thanks
 
-Halcyon stands on the shoulders of an incredible open-source community. None of this would exist without the maintainers behind these projects:
+Halcyon stands on the shoulders of an incredible open-source gacha community. Huge thanks to the maintainers and services that inspired and power it:
 
-> **Special thanks to [Collapse Launcher](https://github.com/CollapseLauncher/Collapse)** ([@neon-nyan](https://github.com/neon-nyan) &amp; contributors) — a massive inspiration for Halcyon and the community launcher I've relied on for years. It set the bar for how thoughtful, fast, and dependable a fan-made gacha desktop tool can be.
+### Inspiration & Community Services
+- **[Collapse Launcher](https://github.com/CollapseLauncher/Collapse)** ([@neon-nyan](https://github.com/neon-nyan) &amp; contributors) — a massive inspiration for Halcyon and the community launcher I've relied on for years. It set the bar for how thoughtful, fast, and dependable a fan-made gacha desktop tool can be.
+- **[Enka.Network](https://enka.network)** ([EnkaNetwork/API-docs](https://github.com/EnkaNetwork/API-docs)) — huge thanks for powering HoYo showcase enrichment, namecards, and build data across Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero.
+- **[Eremora](https://eremora.com)** — huge thanks for making Morimens UID profiles, Awakener showcases, and D-Zone / Phantasmal Dive challenge tracking possible.
+- **[hoyo-codes.seria.moe](https://hoyo-codes.seria.moe)** — thank you for keeping active Genshin, Star Rail, and ZZZ redeem codes reliably up to date for 1-click claiming.
+- **Arknights &amp; NIKKE community data maintainers** — thank you to [Kengxxiao/ArknightsGameData_YoStar](https://github.com/Kengxxiao/ArknightsGameData_YoStar), [yuanyan3060/ArknightsGameResource](https://github.com/yuanyan3060/ArknightsGameResource), [fexli/ArknightsResource](https://github.com/fexli/ArknightsResource), [NKAS BlaBlaLink Data](https://nkas.pages.dev), [nikke-db-legacy](https://nikke-db-legacy.pages.dev), and [DotGG NIKKE](https://dotgg.gg/nikke/) for keeping game catalogs, sprites, and portraits freely available to the community.
 
 ### Community Automation Engines
 Halcyon **does not** bundle or redistribute bot source code. Installing or updating a bot fetches official upstream releases directly from each project:
@@ -149,13 +154,8 @@ Halcyon **does not** bundle or redistribute bot source code. Installing or updat
 | **MaaEnd** | Arknights: Endfield | AGPL-3.0 | [MaaEnd/MaaEnd](https://github.com/MaaEnd/MaaEnd) |
 | **MAA** | Arknights | AGPL-3.0 | [MaaAssistantArknights/MaaAssistantArknights](https://github.com/MaaAssistantArknights/MaaAssistantArknights) |
 | **NIKKEAutoScript** | Goddess of Victory: NIKKE | GPL-3.0 | [megumiss/NIKKEAutoScript](https://github.com/megumiss/NIKKEAutoScript) |
-
-### Community Data Feeds & Asset Catalogs
-- **HoYoverse Profiles & Namecards:** [Enka.Network](https://enka.network) · [EnkaNetwork/API-docs](https://github.com/EnkaNetwork/API-docs)
-- **HoYoverse Redeem Codes:** [hoyo-codes.seria.moe](https://hoyo-codes.seria.moe)
-- **Morimens Profiles & Challenges:** [Eremora](https://eremora.com)
-- **Arknights Data & Operator Art:** [Kengxxiao/ArknightsGameData_YoStar](https://github.com/Kengxxiao/ArknightsGameData_YoStar) · [yuanyan3060/ArknightsGameResource](https://github.com/yuanyan3060/ArknightsGameResource) · [fexli/ArknightsResource](https://github.com/fexli/ArknightsResource)
-- **NIKKE Catalog & Art:** [NKAS BlaBlaLink Data](https://nkas.pages.dev) · [nikke-db-legacy](https://nikke-db-legacy.pages.dev) · [DotGG NIKKE](https://dotgg.gg/nikke/)
+| **MaaFramework** *(framework)* | Arknights / Endfield ecosystem | LGPL-3.0 | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) |
+| **ok-wuthering-waves** *(roadmap)* | Wuthering Waves | GPL-3.0 | [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) |
 
 ### Core Open-Source Stack
 Built with [Tauri](https://github.com/tauri-apps/tauri), [React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [React Flow](https://github.com/xyflow/xyflow), [Lucide](https://github.com/lucide-icons/lucide), [Tabler Icons](https://github.com/tabler/tabler-icons), [Sonner](https://github.com/emilkowal/sonner), [cmdk](https://github.com/pacocoursey/cmdk), and [Tailscale](https://tailscale.com). Full crate and license attributions live in **[THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md)**.
