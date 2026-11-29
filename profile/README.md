@@ -32,7 +32,7 @@
     <a href="#inside-halcyon">Inside Halcyon</a> ·
     <a href="#native-footprint">Native Footprint</a> ·
     <a href="#repositories">Repositories</a> ·
-    <a href="#ecosystem--credits">Ecosystem</a> ·
+    <a href="#ecosystem--special-thanks">Ecosystem</a> ·
     <a href="#privacy-security--disclaimer">Privacy &amp; Security</a>
   </p>
 </div>
@@ -132,9 +132,14 @@ Built natively with **Tauri v2 + Rust** (`lto = true`, `strip = true`, `opt-leve
 
 ---
 
-## Ecosystem & Credits
+## Ecosystem & Special Thanks
 
-Halcyon **does not** bundle or redistribute bot source code. Installing or updating a bot fetches official upstream releases directly from each community project:
+Halcyon stands on the shoulders of an incredible open-source community. None of this would exist without the maintainers behind these projects:
+
+> **Special thanks to [Collapse Launcher](https://github.com/CollapseLauncher/Collapse)** ([@neon-nyan](https://github.com/neon-nyan) &amp; contributors) — a massive inspiration for Halcyon and the community launcher I've relied on for years. It set the bar for how thoughtful, fast, and dependable a fan-made gacha desktop tool can be.
+
+### Community Automation Engines
+Halcyon **does not** bundle or redistribute bot source code. Installing or updating a bot fetches official upstream releases directly from each project:
 
 | Engine | Game | License | Upstream |
 | :--- | :--- | :--- | :--- |
@@ -145,7 +150,15 @@ Halcyon **does not** bundle or redistribute bot source code. Installing or updat
 | **MAA** | Arknights | AGPL-3.0 | [MaaAssistantArknights/MaaAssistantArknights](https://github.com/MaaAssistantArknights/MaaAssistantArknights) |
 | **NIKKEAutoScript** | Goddess of Victory: NIKKE | GPL-3.0 | [megumiss/NIKKEAutoScript](https://github.com/megumiss/NIKKEAutoScript) |
 
-Built with **[Tauri v2](https://tauri.app)**, **[React 19](https://react.dev)**, **[React Flow](https://reactflow.dev)**, and **[Tailwind CSS v4](https://tailwindcss.com)**, with community data enrichment from **[Enka.Network](https://enka.network)**, **[Eremora](https://eremora.com)**, and **[hoyo-codes.seria.moe](https://hoyo-codes.seria.moe)**. Full library and asset attributions live in **[THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md)**.
+### Community Data Feeds & Asset Catalogs
+- **HoYoverse Profiles & Namecards:** [Enka.Network](https://enka.network) · [EnkaNetwork/API-docs](https://github.com/EnkaNetwork/API-docs)
+- **HoYoverse Redeem Codes:** [hoyo-codes.seria.moe](https://hoyo-codes.seria.moe)
+- **Morimens Profiles & Challenges:** [Eremora](https://eremora.com)
+- **Arknights Data & Operator Art:** [Kengxxiao/ArknightsGameData_YoStar](https://github.com/Kengxxiao/ArknightsGameData_YoStar) · [yuanyan3060/ArknightsGameResource](https://github.com/yuanyan3060/ArknightsGameResource) · [fexli/ArknightsResource](https://github.com/fexli/ArknightsResource)
+- **NIKKE Catalog & Art:** [NKAS BlaBlaLink Data](https://nkas.pages.dev) · [nikke-db-legacy](https://nikke-db-legacy.pages.dev) · [DotGG NIKKE](https://dotgg.gg/nikke/)
+
+### Core Open-Source Stack
+Built with [Tauri](https://github.com/tauri-apps/tauri), [React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [React Flow](https://github.com/xyflow/xyflow), [Lucide](https://github.com/lucide-icons/lucide), [Tabler Icons](https://github.com/tabler/tabler-icons), [Sonner](https://github.com/emilkowal/sonner), [cmdk](https://github.com/pacocoursey/cmdk), and [Tailscale](https://tailscale.com). Full crate and license attributions live in **[THIRD_PARTY_NOTICES.md](https://github.com/halcyonhub/.github/blob/main/THIRD_PARTY_NOTICES.md)**.
 
 ---
 
